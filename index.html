@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blue Wave 2026 Sponsors</title>
+<style>
+:root{--blue:#0057b8;--deep:#003a7a;--sky:#00a7e1;--gold:#ffd23f;--soft:#eef8ff;--dark:#08233f;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#e9f8ff,#fff);color:var(--dark)}
+.page{max-width:560px;margin:auto;min-height:100vh;background:#fff;box-shadow:0 0 30px rgba(0,57,120,.15)}
+.hero{background:var(--deep);text-align:center}.hero img{width:100%;display:block}.content{padding:18px}.topbar{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 14px;background:linear-gradient(135deg,var(--deep),var(--blue));color:white;position:sticky;top:0;z-index:10}.topbar button{border:0;border-radius:999px;padding:8px 12px;background:#fff;color:var(--deep);font-weight:bold}
+h1,h2,h3{margin:8px 0}.tag{color:var(--blue);font-weight:bold}.card{background:var(--soft);border:1px solid #d9efff;border-radius:20px;padding:16px;margin:14px 0}.btn{display:block;width:100%;border:0;border-radius:16px;padding:15px 18px;background:linear-gradient(135deg,var(--blue),var(--sky));color:white;font-size:17px;font-weight:bold;text-align:center;text-decoration:none;box-shadow:0 8px 18px rgba(0,87,184,.25);cursor:pointer}.btn.gold{background:linear-gradient(135deg,#d99b00,var(--gold));color:#08233f}.btn.silver{background:linear-gradient(135deg,#777,#ddd);color:#08233f}.grid{display:grid;grid-template-columns:1fr;gap:12px}.price{font-size:32px;font-weight:900;color:var(--deep)}.small{font-size:13px;color:#5c7184}.package ul{padding-left:20px}.package li{margin:6px 0}.sponsors{display:grid;grid-template-columns:1fr;gap:10px}.sponsor{display:flex;gap:10px;align-items:center;background:white;border-radius:14px;padding:10px;text-decoration:none;color:inherit;border:1px solid #d9efff}.sponsor img{width:92px;height:56px;object-fit:cover;border-radius:10px;background:#eef}.pill{display:inline-block;border-radius:999px;padding:4px 8px;font-size:12px;background:#e5f4ff;color:var(--deep);font-weight:bold}.premium{border-left:5px solid var(--gold)}.goldTier{border-left:5px solid #d99b00}.silverTier{border-left:5px solid #aaa}.whatsapp{background:#25D366!important;color:white!important}.center{text-align:center}.footer{padding:18px;text-align:center;color:#5c7184;font-size:13px}.hide{display:none}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar"><button onclick="goHome()">← Home</button><b>💛 Sponsors</b><button onclick="shareApp()">Share</button></div>
+  <div class="hero"><img src="https://i.ibb.co/sdtNGnb1/world-cup-for-the-app.png" alt="Blue Wave 2026"></div>
+  <div class="content">
+    <h1>Support Blue Wave 2026</h1>
+    <p class="tag">A free World Cup tracker app made locally for Curaçao.</p>
+    <p>Businesses can support the project and receive visibility during the tournament.</p>
+
+    <div class="card package premium">
+      <h2>🏆 Premium Sponsor</h2>
+      <div class="price">XCG 200</div>
+      <p class="small">Tournament period</p>
+      <ul>
+        <li>Featured on the landing page</li>
+        <li>Business name and logo</li>
+        <li>Clickable WhatsApp or website link</li>
+        <li>Highest visibility</li>
+      </ul>
+      <a class="btn" id="premiumBtn" target="_blank">Reserve Premium Spot</a>
+    </div>
+
+    <div class="card package goldTier">
+      <h2>🥇 Gold Sponsor</h2>
+      <div class="price">XCG 135</div>
+      <p class="small">Tournament period</p>
+      <ul>
+        <li>Banner ad on one app section</li>
+        <li>Clickable WhatsApp link</li>
+        <li>Good visibility inside the app</li>
+      </ul>
+      <a class="btn gold" id="goldBtn" target="_blank">Reserve Gold Spot</a>
+    </div>
+
+    <div class="card package silverTier">
+      <h2>🥈 Silver Sponsor</h2>
+      <div class="price">XCG 85</div>
+      <p class="small">Tournament period</p>
+      <ul>
+        <li>Business name in scrolling header</li>
+        <li>Clickable WhatsApp link</li>
+        <li>Simple brand presence</li>
+      </ul>
+      <a class="btn silver" id="silverBtn" target="_blank">Reserve Silver Spot</a>
+    </div>
+
+    <div class="card center">
+      <h2>📲 Questions?</h2>
+      <p>WhatsApp us to sponsor, ask questions, or send your logo/banner.</p>
+      <a class="btn whatsapp" id="contactBtn" target="_blank">WhatsApp Blue Wave Team</a>
+    </div>
+
+    <div class="card">
+      <h2>Current Sponsors</h2>
+      <div id="sponsorList" class="sponsors"><p class="small">Loading sponsors...</p></div>
+    </div>
+  </div>
+  <div class="footer">🌊 Blue Wave 2026 — Celebrating Curaçao Together</div>
+</div>
+<script>
+const API_URL = "https://script.google.com/macros/s/AKfycbyWVP3ZJZ_Hxhx5U2dWrzfvWRlcfemc7oOj6-mCniVkW5Sci2cusBJFy6ydnkNO4-pg/exec";
+const LANDING_URL = "https://pracdisolutions.s.gy/5CAmyq";
+const ADMIN_WA = "59995120536";
+
+function waLink(message){return `https://wa.me/${ADMIN_WA}?text=${encodeURIComponent(message)}`}
+function goHome(){ window.location.href = LANDING_URL; }
+function shareApp(){
+  const data={title:'Blue Wave 2026 Sponsors',text:'Support the free Blue Wave 2026 World Cup app.',url:location.href};
+  if(navigator.share){navigator.share(data)}else{navigator.clipboard.writeText(location.href);alert('Link copied')}
+}
+function norm(s){return String(s||'').toLowerCase().trim()}
+function get(obj,...keys){for(const k of keys){if(obj[k]!==undefined && obj[k]!==null && obj[k]!== '') return obj[k]}return ''}
+function tierClass(t){t=norm(t); if(t==='premium')return 'premium'; if(t==='gold')return 'goldTier'; return 'silverTier'}
+function renderSponsors(sponsors){
+  const box=document.getElementById('sponsorList');
+  const list=(sponsors||[]).filter(s=>get(s,'SponsorName','Name'));
+  if(!list.length){box.innerHTML='<p class="small">No sponsor data yet.</p>';return}
+  box.innerHTML=list.map(s=>{
+    const name=get(s,'SponsorName','Name');
+    const tier=get(s,'Tier')||'Sponsor';
+    const img=get(s,'AdURL','Image','Logo');
+    const link=get(s,'WhatsAppLink','Link')||'#';
+    return `<a class="sponsor ${tierClass(tier)}" href="${link}" target="_blank">
+      ${img?`<img src="${img}" alt="${name}">`:''}
+      <div><b>${name}</b><br><span class="pill">${tier}</span></div>
+    </a>`
+  }).join('')
+}
+async function init(){
+  document.getElementById('premiumBtn').href=waLink('I want to reserve a Premium Sponsor spot for Blue Wave 2026.');
+  document.getElementById('goldBtn').href=waLink('I want to reserve a Gold Sponsor spot for Blue Wave 2026.');
+  document.getElementById('silverBtn').href=waLink('I want to reserve a Silver Sponsor spot for Blue Wave 2026.');
+  document.getElementById('contactBtn').href=waLink('Hi, I want more information about sponsoring the Blue Wave 2026 app.');
+  try{
+    const r=await fetch(API_URL+'?action=all');
+    const j=await r.json();
+    renderSponsors(j.sponsors||[]);
+  }catch(e){
+    document.getElementById('sponsorList').innerHTML='<p class="small">Could not load sponsors right now.</p>';
+  }
+}
+init();
+</script>
+</body>
+</html>
